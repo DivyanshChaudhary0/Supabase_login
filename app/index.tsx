@@ -1,3 +1,4 @@
+import { router } from "expo-router";
 import { Button, Text, View } from "react-native";
 
 export default function Index() {
@@ -12,7 +13,7 @@ export default function Index() {
       <Text style={{ textAlign: "center", paddingVertical: 8 }}>
         This is my home screen, it will show when user is authenticated.
       </Text>
-      <Button title="Logout" onPress={() => console.log("logout Press")} />
+      <Button title="Logout" onPress={() => router.push("/Login")} />
     </View>
   );
 }
